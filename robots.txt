@@ -1,2 +1,47 @@
+# StoryArc Aerial — staging site (pre-launch)
+# Crawling is allowed for search and AI crawlers so pages and the
+# machine-readable files (sitemap.xml, llms.txt) can be fetched.
+# Indexing is controlled separately: every page on this staging site
+# carries a noindex directive, and stays out of search indexes,
+# until launch. robots.txt governs crawling only, never indexing.
+
+# AI search and assistant crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Everyone else
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://brockbrownorg.github.io/storyarc-aerial/sitemap.xml

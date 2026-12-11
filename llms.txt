@@ -1,0 +1,65 @@
+# StoryArc Aerial
+
+> StoryArc Aerial is a cinematic FPV and aerial storytelling company in Omaha, Nebraska. Tagline: "Cinematic FPV and aerial storytelling for brands, events, and production teams." It turns a venue, an event, or a production into film customers feel: guests who arrive already sold, sponsors who see their money working, and footage an editor can actually use.
+
+StoryArc Aerial is based in Omaha, Nebraska and serves the Omaha metropolitan area, with event and motorsports coverage across Nebraska and Iowa. Every project is planned like a production: the location and airspace are checked free before booking, every quote is written and line by line, and weather rescheduling never punishes the buyer.
+
+Published commitments: flythroughs from $1,250; replies within one business day; finished films within five business days; production files within two business days; free location and airspace check before you book.
+
+## Services
+
+- [FPV Flythroughs](https://brockbrownorg.github.io/storyarc-aerial/services.html): One continuous flight through a venue, attraction, or facility, so a viewer feels the visit before they ever arrive. Filmed around your bookings, usually in a single visit of one to two hours. From $1,250, quoted in writing.
+- [Brand and Business Stories](https://brockbrownorg.github.io/storyarc-aerial/services.html): Aerial sequences that give a brand story scale, built for launches, rebrands, recruiting, and the film on your homepage.
+- [Event Coverage](https://brockbrownorg.github.io/storyarc-aerial/services.html): The energy of the day, captured in motion: a recap film that sells next year's tickets, and sponsor ready cuts that show backers their money working.
+- [Action & Motorsports](https://brockbrownorg.github.io/storyarc-aerial/services.html): FPV chase and aerial coverage for motocross, off road, drift, and track days, at sanctioned events and closed courses only, with organizer approval arranged before race day.
+- [An Aerial Unit for Productions](https://brockbrownorg.github.io/storyarc-aerial/filmmakers.html): StoryArc plugs into film and video productions as the aerial unit: creative integration, call sheet discipline, and files matched to the production's settings, delivered for post within two business days. White label welcome; your client stays yours.
+
+## Core pages
+
+- [Home](https://brockbrownorg.github.io/storyarc-aerial/): What StoryArc Aerial does, the five services, typical pricing anchors, and how a project runs from first call to final file.
+- [Services](https://brockbrownorg.github.io/storyarc-aerial/services.html): The five service lanes in detail, who each is for, and straightforward pricing in writing.
+- [For Filmmakers](https://brockbrownorg.github.io/storyarc-aerial/filmmakers.html): How the aerial unit integrates with production teams, what you receive, and answers to production teams' questions.
+- [Safety](https://brockbrownorg.github.io/storyarc-aerial/safety.html): How StoryArc plans flights, checks locations and airspace, and works around people, weather, and venue rules.
+- [Blog: Omaha Drone Video Guides](https://brockbrownorg.github.io/storyarc-aerial/blog.html): 108 guides organized by the five questions buyers ask: cost, whether it can fly here, choosing well, what happens after booking, and what it will do for your project.
+- [Get a Quote](https://brockbrownorg.github.io/storyarc-aerial/quote.html): Request a written, line by line quote. Replies within one business day.
+
+## Guides: What will it cost, and is it worth it?
+
+- [What Does Drone Video Actually Cost in Omaha? An Honest Guide](https://brockbrownorg.github.io/storyarc-aerial/blog-drone-video-cost-omaha.html): Real drone video price ranges in Omaha by project type, the five things that move a quote, and how to compare quotes line by line before you book anyone.
+- [Is Drone Video Worth It for a Business Like Yours? An Honest Answer](https://brockbrownorg.github.io/storyarc-aerial/blog-is-drone-video-worth-it.html): An honest answer to whether drone video pays off: the businesses it earns bookings for, the ones it does not, and three questions to ask before you spend anything.
+- [Why Three Drone Quotes for the Same Job Came Back at $600, $2,400, and $7,500](https://brockbrownorg.github.io/storyarc-aerial/blog-why-drone-video-quotes-vary.html): Three quotes, three totals, one project. What each number is really describing, and how to tell which job you are actually buying.
+- [The Budget Conversation: What to Tell a Videographer About Money](https://brockbrownorg.github.io/storyarc-aerial/blog-budget-conversation-videographer.html): Should you tell a videographer your budget? Yes, and here is how to do it so the number works for you instead of floating to the quote.
+
+## Guides: Can it even fly here?
+
+- [Can a Drone Even Fly at Your Omaha Event? Airspace, Venue Rules, and Crowds in Plain English](https://brockbrownorg.github.io/storyarc-aerial/blog-can-drone-fly-at-your-omaha-event.html): The four checks that decide it: airspace, venue rules, property permission, and crowds, in plain English.
+- [The Free Location Check: What We Look At Before Anyone Promises You a Flight](https://brockbrownorg.github.io/storyarc-aerial/blog-free-location-check-what-we-look-at.html): What the free drone location check actually looks at: airspace, permissions, ground conditions, crowds, and weather, step by step, before any promise.
+- [Nebraska Wind vs. Your Shoot Day: How Weather Calls Actually Get Made](https://brockbrownorg.github.io/storyarc-aerial/blog-nebraska-wind-weather-calls.html): What happens if wind or storms threaten your drone shoot in Nebraska, how weather calls get made, and why rescheduling never punishes you.
+- [Flying Near Eppley: What Downtown and RiverFront Shoots Actually Require](https://brockbrownorg.github.io/storyarc-aerial/blog-flying-near-eppley.html): Flying a drone near Eppley Airfield, downtown Omaha, or the RiverFront: what authorization, timing, and planning those shoots actually require.
+
+## Guides: How do I choose well?
+
+- [10 Questions to Ask Any Drone Videographer Before You Book (Including Us)](https://brockbrownorg.github.io/storyarc-aerial/blog-questions-to-ask-drone-videographer.html): Ten vetting questions for any drone videographer, with StoryArc answers printed beside each one so you can compare us like anyone else.
+- [How to Compare Drone Video Quotes: The Line by Line Checklist](https://brockbrownorg.github.io/storyarc-aerial/blog-compare-drone-video-quotes-checklist.html): A simple checklist for reading drone video quotes side by side, so the total you choose is the job you actually meant to buy.
+- [Five Signs a Cheap Drone Quote Will Cost You More Later](https://brockbrownorg.github.io/storyarc-aerial/blog-cheap-drone-quote-warning-signs.html): Cheap is fine when the scope is honest. These five signs in a quote predict reshoots, extra fees, and unusable rights later.
+
+## Guides: What happens if I book?
+
+- [Your First Drone Shoot, Step by Step: From First Call to Final File](https://brockbrownorg.github.io/storyarc-aerial/blog-first-drone-shoot-step-by-step.html): The whole process, step by step, from first message to finished film delivery.
+- [What Happens on Flythrough Day: Two Hours, One Flight Path, Zero Chaos](https://brockbrownorg.github.io/storyarc-aerial/blog-flythrough-day-what-happens.html): A step by step account of flythrough day, from arrival and walkthrough to final take and delivery.
+- [What We Need From You Before a Shoot (It Is Less Than You Think)](https://brockbrownorg.github.io/storyarc-aerial/blog-what-we-need-from-you-before-a-shoot.html): The short list of what StoryArc actually needs from you before filming day.
+- [What a Production Should Expect in the Two Days After the Shoot](https://brockbrownorg.github.io/storyarc-aerial/blog-after-the-shoot-delivery.html): What happens in the two business days after a production aerial shoot, from backup and logging to organised delivery your editor can start on.
+
+## Guides: What will it do for yours?
+
+- [What Is an FPV Flythrough? The One Take Tour, Explained Plainly](https://brockbrownorg.github.io/storyarc-aerial/blog-what-is-an-fpv-flythrough.html): What an FPV flythrough is, how one continuous flight shows a whole venue, and when it helps people book before they visit.
+- [How Much Does a Venue Flythrough Cost? (and What Moves It)](https://brockbrownorg.github.io/storyarc-aerial/blog-venue-flythrough-cost.html): Venue flythrough pricing in Omaha: the published range, the factors that move a quote inside it, and what a written quote should list.
+- [The Homepage Film: What Your Website's First Ten Seconds Should Show](https://brockbrownorg.github.io/storyarc-aerial/blog-homepage-film-first-ten-seconds.html): What a business homepage film should show in ten seconds: the place, the people, and the proof a visitor needs before they decide to stay.
+- [Your Recap Video Is Next Year's Ticket Sales Team](https://brockbrownorg.github.io/storyarc-aerial/blog-recap-video-ticket-sales.html): A good event recap film sells next year, renews sponsors, and gives people who stayed home a reason to come.
+- [What Race Day Aerial Coverage Costs: Day Rates, Weekends, and Seasons](https://brockbrownorg.github.io/storyarc-aerial/blog-race-day-aerial-coverage-cost.html): Race day aerial coverage is priced by the event day, with weekends and seasons built from the same blocks. The published figures and what moves them.
+- [How to Brief an Aerial Unit (So Your Editor Gets Footage That Cuts)](https://brockbrownorg.github.io/storyarc-aerial/blog-how-to-brief-an-aerial-unit.html): How to brief an aerial unit so your editor gets sequences that cut, with call sheet details, shot intent, and delivery agreed before shoot day.
+
+## Optional
+
+- [All 108 guides](https://brockbrownorg.github.io/storyarc-aerial/blog.html): The complete guide library, organized by question, audience, topic, and month.
+- [Sitemap](https://brockbrownorg.github.io/storyarc-aerial/sitemap.xml): Every published page on the site.
